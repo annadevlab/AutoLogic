@@ -1,0 +1,5 @@
+pymupdf>=1.24
+openpyxl>=3.1
+lxml>=5.0
+pillow>=10.0
+pyspellchecker>=0.8
