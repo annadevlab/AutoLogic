@@ -1,0 +1,562 @@
+{
+ "_about": "Example tag suffix list (the WC_PGC_TWO_UNITS / WC_PGC_MULTI_UNITS pins). One entry per pin name: P, M1, M2 and a short description (desc). x is counted by AutoLogic. 'check' is an optional note shown on the Debug sheet. Copy this file into the input folder as tag_suffixes.json and add your own pins.",
+ "iLocalTime": {
+  "P": "K",
+  "M1": "",
+  "M2": "",
+  "desc": "PLC Local Time"
+ },
+ "iUnitCount": {
+  "P": "CST",
+  "M1": "",
+  "M2": "",
+  "desc": "Number of Installed Units"
+ },
+ "iDutyCount": {
+  "P": "CST",
+  "M1": "",
+  "M2": "",
+  "desc": "Number of Duty Units"
+ },
+ "iMaximumRunningUnits": {
+  "P": "CST",
+  "M1": "",
+  "M2": "",
+  "desc": "Maximum Number of Running Units"
+ },
+ "iRequestedUnits": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Number of Units Requested by Process"
+ },
+ "iEnableAlternateMode": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Enable Alternate Mode"
+ },
+ "iUnit1Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 1 Ready"
+ },
+ "iUnit2Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 2 Ready"
+ },
+ "iUnit3Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 3 Ready"
+ },
+ "iUnit4Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 4 Ready"
+ },
+ "iUnit5Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 5 Ready"
+ },
+ "iUnit6Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 6 Ready"
+ },
+ "iUnit7Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 7 Ready"
+ },
+ "iUnit8Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 8 Ready"
+ },
+ "iUnit9Ready": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 9 Ready"
+ },
+ "iUnit1Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 1 Running"
+ },
+ "iUnit2Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 2 Running"
+ },
+ "iUnit3Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 3 Running"
+ },
+ "iUnit4Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 4 Running"
+ },
+ "iUnit5Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 5 Running"
+ },
+ "iUnit6Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 6 Running"
+ },
+ "iUnit7Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 7 Running"
+ },
+ "iUnit8Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 8 Running"
+ },
+ "iUnit9Running": {
+  "P": "RNG",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 9 Running"
+ },
+ "iEnableRunHoursPriority": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Enable Run Hours Priority"
+ },
+ "iEnableCycleCountMode": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Enable Cycle Count Mode"
+ },
+ "iEnableRuntimeCycleMode": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Enable Runtime Cycle Mode"
+ },
+ "iEnableScheduleCycleMode": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Enable Schedule Cycle Mode"
+ },
+ "iWeeklyScheduleCycleSelect": {
+  "P": "SEL",
+  "M1": "",
+  "M2": "",
+  "desc": "Schedule Cycle Type (0 = Daily, 1 = Weekly)"
+ },
+ "iCycleSetpoint": {
+  "P": "CYC",
+  "M1": "S",
+  "M2": "",
+  "desc": "Cycle Setpoint"
+ },
+ "iMaximumRuntimeSetpoint": {
+  "P": "K",
+  "M1": "S",
+  "M2": "H",
+  "desc": "Maximum Runtime Setpoint (min)"
+ },
+ "iScheduleWeekday": {
+  "P": "K",
+  "M1": "S",
+  "M2": "",
+  "desc": "Scheduled Weekday (1 = Sunday to 7 = Saturday)"
+ },
+ "iScheduleHour": {
+  "P": "K",
+  "M1": "S",
+  "M2": "",
+  "desc": "Scheduled Hour (0 to 23)"
+ },
+ "iScheduleMinute": {
+  "P": "K",
+  "M1": "S",
+  "M2": "",
+  "desc": "Scheduled Minute (0 to 59)"
+ },
+ "iForceSelectionSetpoint": {
+  "P": "FCE",
+  "M1": "S",
+  "M2": "",
+  "desc": "Force Selection Setpoint"
+ },
+ "iSettlingTime": {
+  "P": "TMR",
+  "M1": "S",
+  "M2": "K",
+  "desc": "Unit Changeover Delay Time (s)"
+ },
+ "iAllowInterruptedChangeover": {
+  "P": "PMN",
+  "M1": "",
+  "M2": "",
+  "desc": "Allow Changeover While Unit Running"
+ },
+ "iStartBeforeStop": {
+  "P": "SEL",
+  "M1": "",
+  "M2": "",
+  "desc": "Changeover Order (0 = Stop First, 1 = Start First)"
+ },
+ "iEvaluateRunningFeedback": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Evaluate Running Feedback in Changeover"
+ },
+ "iVoltsHealthy": {
+  "P": "E",
+  "M1": "",
+  "M2": "",
+  "desc": "Station Voltage Healthy"
+ },
+ "iTestDuty": {
+  "P": "TST",
+  "M1": "",
+  "M2": "",
+  "desc": "Test Duty Unit"
+ },
+ "iDutySelectorAvailable": {
+  "P": "AVL",
+  "M1": "",
+  "M2": "",
+  "desc": "Duty Selector Switch Available"
+ },
+ "iDutySelectorBit1": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Duty Selector Switch Bit 1 (Unit 1)"
+ },
+ "iDutySelectorBit2": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Duty Selector Switch Bit 2 (Unit 2)"
+ },
+ "iUnit1ForceStartButton": {
+  "P": "FCE",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 1 Force Start Push Button"
+ },
+ "iUnit2ForceStartButton": {
+  "P": "FCE",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 2 Force Start Push Button"
+ },
+ "iEnableDutyARun": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Enable Duty A Run"
+ },
+ "iDutyAAutoCall": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Duty A Auto Call (1 = Start)"
+ },
+ "iEnableDutyBRun": {
+  "P": "ENA",
+  "M1": "",
+  "M2": "",
+  "desc": "Enable Duty B Run"
+ },
+ "iDutyBAutoCall": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Duty B Auto Call (1 = Start)"
+ },
+ "iStationStarting": {
+  "P": "STR",
+  "M1": "",
+  "M2": "",
+  "desc": "Station Starting"
+ },
+ "iStationOverrideStop": {
+  "P": "OVR",
+  "M1": "",
+  "M2": "",
+  "desc": "Station Override Stop"
+ },
+ "iUnit1CyclesSetpoint": {
+  "P": "CYC",
+  "M1": "S",
+  "M2": "",
+  "desc": "Unit 1 Run Cycle Setpoint"
+ },
+ "iUnit2CyclesSetpoint": {
+  "P": "CYC",
+  "M1": "S",
+  "M2": "",
+  "desc": "Unit 2 Run Cycle Setpoint"
+ },
+ "iqPrioritySetpoint": {
+  "P": "DTY",
+  "M1": "S",
+  "M2": "",
+  "desc": "Priority Setpoint"
+ },
+ "iqDutyChange": {
+  "P": "DTY",
+  "M1": "C",
+  "M2": "",
+  "desc": "External Duty Change Request"
+ },
+ "iqForceStart": {
+  "P": "STR",
+  "M1": "C",
+  "M2": "",
+  "desc": "Force Start"
+ },
+ "iqForceStop": {
+  "P": "STP",
+  "M1": "C",
+  "M2": "",
+  "desc": "Force Stop"
+ },
+ "iqCounterReset": {
+  "P": "RST",
+  "M1": "C",
+  "M2": "",
+  "desc": "Counter and Run Hour Reset"
+ },
+ "iqPGCData": {
+  "P": "ZZZ",
+  "M1": "",
+  "M2": "",
+  "desc": "PGC Data",
+  "check": "data block (UDT), not a single signal - suffix is a placeholder"
+ },
+ "iqSelectDutyOff": {
+  "P": "SEL",
+  "M1": "C",
+  "M2": "",
+  "desc": "Duty Off Select"
+ },
+ "iqSelectUnit1Duty": {
+  "P": "SEL",
+  "M1": "C",
+  "M2": "",
+  "desc": "Unit 1 Duty Select"
+ },
+ "iqSelectUnit2Duty": {
+  "P": "SEL",
+  "M1": "C",
+  "M2": "",
+  "desc": "Unit 2 Duty Select"
+ },
+ "iqSelectAlternate": {
+  "P": "SEL",
+  "M1": "C",
+  "M2": "",
+  "desc": "Alternate Duty Select"
+ },
+ "iqForceStartUnit1": {
+  "P": "STR",
+  "M1": "C",
+  "M2": "",
+  "desc": "Unit 1 Force Start"
+ },
+ "iqForceStopUnit1": {
+  "P": "STP",
+  "M1": "C",
+  "M2": "",
+  "desc": "Unit 1 Force Stop"
+ },
+ "iqForceStartUnit2": {
+  "P": "STR",
+  "M1": "C",
+  "M2": "",
+  "desc": "Unit 2 Force Start"
+ },
+ "iqForceStopUnit2": {
+  "P": "STP",
+  "M1": "C",
+  "M2": "",
+  "desc": "Unit 2 Force Stop"
+ },
+ "qPriorityFeedback": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Priority Feedback"
+ },
+ "qRequestedUnits": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Number of Units Requested"
+ },
+ "qDutyCompletedRuntime": {
+  "P": "K",
+  "M1": "Q",
+  "M2": "",
+  "desc": "Duty Unit Accumulated Runtime (min)"
+ },
+ "qDutyCompletedCycles": {
+  "P": "CYC",
+  "M1": "Q",
+  "M2": "",
+  "desc": "Duty Unit Completed Cycles"
+ },
+ "qForceReady": {
+  "P": "RDY",
+  "M1": "",
+  "M2": "",
+  "desc": "Force Ready"
+ },
+ "qForceActive": {
+  "P": "FCE",
+  "M1": "",
+  "M2": "",
+  "desc": "Force Active"
+ },
+ "qStandbyCalled": {
+  "P": "SBY",
+  "M1": "",
+  "M2": "",
+  "desc": "Standby Called"
+ },
+ "qInsufficientReadyUnits": {
+  "P": "NAV",
+  "M1": "A",
+  "M2": "",
+  "desc": "Not Enough Ready Units to Start"
+ },
+ "qUnit1Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 1 Call"
+ },
+ "qUnit2Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 2 Call"
+ },
+ "qUnit3Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 3 Call"
+ },
+ "qUnit4Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 4 Call"
+ },
+ "qUnit5Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 5 Call"
+ },
+ "qUnit6Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 6 Call"
+ },
+ "qUnit7Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 7 Call"
+ },
+ "qUnit8Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 8 Call"
+ },
+ "qUnit9Call": {
+  "P": "RTR",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 9 Call"
+ },
+ "qStatus": {
+  "P": "STA",
+  "M1": "",
+  "M2": "",
+  "desc": "PGC Status"
+ },
+ "qDutyOff": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Duty Off"
+ },
+ "qUnit1Duty": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 1 Duty"
+ },
+ "qUnit2Duty": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 2 Duty"
+ },
+ "qAlternateDuty": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Alternate Duty"
+ },
+ "qUnit1Forced": {
+  "P": "FCE",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 1 Forced"
+ },
+ "qUnit2Forced": {
+  "P": "FCE",
+  "M1": "",
+  "M2": "",
+  "desc": "Unit 2 Forced"
+ },
+ "qDutyChangePending": {
+  "P": "DTY",
+  "M1": "",
+  "M2": "",
+  "desc": "Duty Change Pending"
+ }
+}
